@@ -1,0 +1,60 @@
+SETLIST – OFFLINE-VERSION
+=========================
+
+Diese App läuft komplett ohne Internet und ohne Claude-Konto.
+Alle Songs, Setlists und PDFs werden nur auf dem jeweiligen Gerät gespeichert.
+
+Inhalt dieses Ordners (alle Dateien gehören zusammen):
+  index.html            die App
+  sw.js                 macht die App offline verfügbar
+  manifest.webmanifest  App-Name und Symbol für den Home-Bildschirm
+  icon-*.png            App-Symbole
+
+
+1) EINMALIG: DIE DATEIEN INS NETZ STELLEN
+-----------------------------------------
+Die Dateien müssen einmal über eine https-Adresse erreichbar sein.
+Danach braucht das iPad kein Internet mehr.
+
+Möglichkeit A – eigener Webserver (z. B. Firmen-Webspace)
+  Den ganzen Ordner hochladen, z. B. nach https://www.eure-domain.de/setlist/
+
+Möglichkeit B – GitHub Pages (kostenlos, geht auch am iPad in Safari)
+  1. Auf github.com kostenloses Konto anlegen.
+  2. Oben rechts „+“ > „New repository“, Name z. B. „setlist“, „Public“, „Create repository“.
+  3. „uploading an existing file“ antippen und ALLE Dateien dieses Ordners hochladen,
+     dann „Commit changes“.
+  4. Im Repository „Settings“ > „Pages“: bei „Branch“ „main“ wählen, „Save“.
+  5. Nach 1–2 Minuten ist die App erreichbar unter
+     https://DEIN-NAME.github.io/setlist/
+  Hinweis: Die App-Dateien sind dann öffentlich abrufbar. Deine PDFs NICHT –
+  die liegen nur auf deinem iPad.
+
+
+2) AUF DEM IPAD EINRICHTEN
+--------------------------
+  1. Die Adresse in Safari öffnen (mit Internet).
+  2. Teilen-Symbol > „Zum Home-Bildschirm“.
+  3. Ab jetzt die App IMMER über das Symbol auf dem Home-Bildschirm starten.
+     Sie funktioniert dann auch im Flugmodus.
+
+  Wichtig: Die Daten der Home-Bildschirm-App sind getrennt von Safari.
+  PDFs also erst importieren, nachdem du die App über das Symbol gestartet hast.
+
+
+3) DATENSICHERUNG
+-----------------
+Da alles nur auf dem iPad liegt: regelmäßig sichern!
+  Band-Auswahl oben antippen > „Datensicherung“ > „Sicherung erstellen“
+  > „In Dateien sichern“ (z. B. iCloud Drive).
+Über „Sicherung einspielen …“ holst du die Daten zurück oder überträgst sie
+auf ein anderes Gerät.
+
+Wird die App vom Home-Bildschirm gelöscht, sind auch die Daten weg.
+
+
+4) UPDATES
+----------
+Neue Version einfach über die alten Dateien hochladen (gleiche Adresse).
+Die App holt sich das Update beim nächsten Start mit Internet automatisch;
+aktiv wird es beim übernächsten Start. Deine Daten bleiben erhalten.
